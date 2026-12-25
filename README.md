@@ -8,6 +8,8 @@ Your data. Your devices. Your control.
 
 It provides encrypted local data storage and direct device-to-device synchronization over a local network — without requiring cloud storage or a third-party server.
 
+![DeepOwn](assets/deepown-vaults.png)
+
 ## Why DeepOwn?
 
 Many applications rely on cloud services to store and synchronize data. DeepOwn takes a different approach: your data stays on your devices, and your devices communicate directly when they are connected to the same reachable local network.
