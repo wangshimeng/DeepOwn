@@ -48,6 +48,14 @@ Large attachments are transferred through separate WebSocket connections.
 - Windows
 - Linux
 
+## Documentation
+
+Technical documentation about DeepOwn's architecture and implementation:
+
+- [Device Discovery](docs/device-discovery.md) – How devices discover each other using mDNS, UDP multicast, and UDP broadcast.
+- [Peer-to-Peer Synchronization](docs/peer-to-peer-sync.md) – How devices establish connections and synchronize data over a local network.
+- [Revision History](docs/revision-history.md) – How revisions are created, synchronized, and restored, including concurrent edits.
+  
 ## Learn More
 
 - Website: https://deepown.app
